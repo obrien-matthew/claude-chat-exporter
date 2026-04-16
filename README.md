@@ -2,6 +2,9 @@
 
 A browser console script that exports your [claude.ai](https://claude.ai) conversations as markdown and JSON files, packaged in a ZIP.
 
+> [!CAUTION]
+> **Never blindly paste code into your browser's DevTools console.** Any script running in the console has full access to your session -- it can read your cookies, make API calls on your behalf, and exfiltrate your data. Before running this or any console script, **read through the code and understand what it does**. This script is short, single-file, and fully auditable for exactly that reason.
+
 ## Features
 
 - Fetches all conversations via Claude's internal API
